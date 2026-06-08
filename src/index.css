@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+
+  body {
+    background-color: #07070e;
+    color: #e2e2f0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 5px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #2a2a40;
+    border-radius: 4px;
+  }
+
+  .animate-slide-in-delay-1 {
+    animation-delay: 0.08s;
+  }
+  .animate-slide-in-delay-2 {
+    animation-delay: 0.16s;
+  }
+  .animate-slide-in-delay-3 {
+    animation-delay: 0.24s;
+  }
+  .animate-slide-in-delay-4 {
+    animation-delay: 0.32s;
+  }
+}
